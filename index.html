@@ -6,37 +6,31 @@
 <title>Phuong Nam Nguyen - Account Executive CV</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --deep-blue:#1a4f8a;
-    --deep-blue-dark:#0f3763;
-    --text-dark:#262626;
-    --text-body:#3a3a3a;
-    --accent-red:#e8543a;
-    --line-grey:#d9d9d9;
-    --bg:#fafafa;
-    --card-bg:#ffffff;
+    --deep-blue:#1a4d8f;
+    --text-dark:#2b2b2b;
+    --accent-red:#e2472b;
+    --rule:#c9d8ea;
+    --bg:#f7f7f5;
+    --card:#ffffff;
   }
-
   *{box-sizing:border-box;}
-
   body{
     margin:0;
-    font-family:'Montserrat', sans-serif;
+    font-family:'Montserrat',sans-serif;
     background:var(--bg);
-    color:var(--text-body);
+    color:var(--text-dark);
     -webkit-font-smoothing:antialiased;
   }
-
   .page{
-    max-width:900px;
-    margin:0 auto;
-    background:var(--card-bg);
-    padding:48px 56px 64px;
+    max-width:850px;
+    margin:40px auto;
+    background:var(--card);
+    padding:48px 56px 60px;
+    box-shadow:0 4px 24px rgba(0,0,0,0.06);
   }
-
-  /* ---------- Language toggle ---------- */
   .lang-toggle{
     position:fixed;
     top:20px;
@@ -45,331 +39,334 @@
     display:flex;
     align-items:center;
     background:#ffffff;
-    border:1px solid var(--line-grey);
+    border:1px solid var(--rule);
     border-radius:999px;
     padding:4px;
-    box-shadow:0 4px 14px rgba(0,0,0,0.08);
-    font-size:13px;
+    box-shadow:0 3px 12px rgba(0,0,0,0.12);
     font-weight:600;
-    cursor:pointer;
+    font-size:13px;
     user-select:none;
-    transition:box-shadow .2s ease;
   }
-  .lang-toggle:hover{ box-shadow:0 6px 18px rgba(0,0,0,0.12); }
-  .lang-toggle span{
-    padding:6px 14px;
+  .lang-toggle button{
+    border:none;
+    background:transparent;
+    padding:7px 14px;
     border-radius:999px;
-    color:#9a9a9a;
-    transition:all .25s ease;
+    cursor:pointer;
+    font-family:'Montserrat',sans-serif;
+    font-weight:700;
+    font-size:12.5px;
+    letter-spacing:0.03em;
+    color:#9aa5b1;
+    transition:all 0.25s ease;
   }
-  .lang-toggle span.active{
+  .lang-toggle button.active{
     background:var(--deep-blue);
     color:#fff;
   }
-
-  /* ---------- Header ---------- */
+  .lang-toggle .divider{
+    color:#c7cdd4;
+    font-weight:400;
+  }
   header{
     display:flex;
     justify-content:space-between;
     align-items:flex-start;
-    border-bottom:3px solid var(--deep-blue-dark);
     padding-bottom:14px;
-    margin-bottom:22px;
+    border-bottom:3px solid var(--deep-blue);
   }
-  .name-block .name{
+  .name-block h1{
+    margin:0;
     font-size:30px;
     font-weight:800;
-    letter-spacing:0.5px;
-    color:var(--deep-blue-dark);
-    margin:0;
+    letter-spacing:0.02em;
+    color:var(--deep-blue);
     text-transform:uppercase;
   }
   .name-block .role{
-    font-size:16px;
-    font-weight:700;
-    color:var(--deep-blue-dark);
     margin-top:4px;
+    font-size:15px;
+    font-weight:700;
+    color:var(--deep-blue);
   }
   .contact-block{
     text-align:right;
-    font-size:13px;
-    color:var(--text-body);
+    font-size:12.5px;
     line-height:1.9;
     white-space:nowrap;
   }
-  .contact-block div{ display:flex; justify-content:flex-end; align-items:center; gap:6px; }
-  .contact-icon{ color:var(--accent-red); font-size:13px; }
-
-  /* ---------- Sections ---------- */
-  section{ margin-bottom:22px; }
-  .section-title{
+  .contact-block div{display:flex;align-items:center;justify-content:flex-end;gap:6px;}
+  .contact-block .icon{color:var(--accent-red);font-size:13px;}
+  section{margin-top:26px;}
+  .sec-title{
     font-size:15px;
     font-weight:800;
-    letter-spacing:0.5px;
-    color:var(--deep-blue-dark);
+    letter-spacing:0.06em;
+    color:var(--deep-blue);
     text-transform:uppercase;
     margin:0 0 6px 0;
   }
-  .section-rule{
-    border:none;
-    border-top:1.5px solid var(--deep-blue);
-    margin:0 0 12px 0;
+  .sec-rule{
+    height:1.5px;
+    background:var(--deep-blue);
+    opacity:0.55;
+    margin-bottom:12px;
   }
-
-  .summary-text{
-    font-size:13.5px;
-    line-height:1.65;
-    color:var(--text-body);
-    margin:0;
+  .summary-text{font-size:13.3px;line-height:1.7;color:var(--text-dark);}
+  .edu-line, .exp-line{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:6px;
   }
-
-  /* ---------- Education ---------- */
-  .edu-title{
-    font-size:14px;
+  .org{
     font-weight:700;
-    font-style:italic;
-    color:var(--deep-blue-dark);
-    margin-bottom:6px;
-  }
-
-  ul.bullets{
-    margin:6px 0 0 0;
-    padding-left:20px;
-  }
-  ul.bullets li{
-    font-size:13.5px;
-    line-height:1.6;
-    margin-bottom:4px;
-    color:var(--text-body);
-  }
-
-  /* ---------- Experience ---------- */
-  .job{ margin-bottom:18px; }
-  .job:last-child{ margin-bottom:0; }
-  .job-header{
-    font-size:14px;
-    margin-bottom:2px;
-  }
-  .job-header .company{
-    font-weight:700;
-    color:var(--deep-blue-dark);
+    color:var(--deep-blue);
     text-transform:uppercase;
-  }
-  .job-header .dates{
-    font-weight:700;
-    font-style:italic;
-    color:var(--deep-blue-dark);
-  }
-  .job-role{
-    font-weight:700;
-    font-style:italic;
-    color:var(--text-dark);
     font-size:13.5px;
+  }
+  .dates{
+    font-style:italic;
+    font-weight:700;
+    font-size:12.5px;
+    color:var(--text-dark);
+    white-space:nowrap;
+  }
+  .role-title{
+    font-weight:700;
+    color:var(--deep-blue);
+    font-size:13.3px;
+    margin:2px 0 6px 0;
+  }
+  ul{
+    margin:6px 0 0 0;
+    padding-left:18px;
+  }
+  ul li{
+    font-size:13px;
+    line-height:1.65;
     margin-bottom:6px;
   }
-
-  strong{ color:var(--text-dark); font-weight:700; }
-
-  /* ---------- Core competencies / certification ---------- */
-  .comp-line{ margin-bottom:6px; font-size:13.5px; line-height:1.6; }
-  .comp-label{ font-weight:700; color:var(--text-dark); }
-
-  /* ---------- Extra activities ---------- */
-  .activity-title{ font-weight:700; font-size:14px; color:var(--text-dark); margin-bottom:2px;}
-  .activity-team{ font-weight:700; font-style:italic; font-size:13.5px; margin-bottom:6px; color:var(--text-body);}
-
-  footer.page-footer{
-    text-align:center;
-    font-size:11px;
-    color:#b3b3b3;
-    margin-top:36px;
+  .exp-block{margin-bottom:18px;}
+  .exp-block:last-child{margin-bottom:0;}
+  .comp-row, .cert-row{
+    font-size:13px;
+    line-height:1.7;
+    margin-bottom:6px;
   }
-
-  @media (max-width:700px){
-    .page{ padding:32px 22px 48px; }
-    header{ flex-direction:column; gap:14px; }
-    .contact-block{ text-align:left; }
-    .contact-block div{ justify-content:flex-start; }
-    .lang-toggle{ top:12px; right:12px; }
+  .activity-title{
+    font-weight:700;
+    font-size:13.3px;
+    color:var(--text-dark);
   }
-
-  [data-i18n]{ transition:opacity .15s ease; }
+  .activity-team{
+    font-style:italic;
+    font-weight:700;
+    font-size:12.8px;
+    margin:2px 0 8px 0;
+  }
+  @media (max-width:640px){
+    .page{padding:28px 22px 40px;margin:0;}
+    header{flex-direction:column;gap:14px;}
+    .contact-block{text-align:left;}
+    .contact-block div{justify-content:flex-start;}
+    .edu-line, .exp-line{flex-direction:column;align-items:flex-start;}
+    .lang-toggle{top:12px;right:12px;}
+  }
 </style>
 </head>
 <body>
 
-<div class="lang-toggle" id="langToggle" role="button" aria-label="Toggle language">
-  <span id="enLabel" class="active">EN</span><span style="color:#c9c9c9; padding:0;">|</span><span id="viLabel">VI</span>
+<div class="lang-toggle">
+  <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+  <span class="divider">|</span>
+  <button id="btn-vi" onclick="setLang('vi')">VI</button>
 </div>
 
 <div class="page">
 
   <header>
     <div class="name-block">
-      <p class="name">Phuong Nam Nguyen</p>
-      <p class="role" data-en="Account Executive" data-vi="Chuyên viên Khách hàng (Account Executive)">Account Executive</p>
+      <h1>Phuong Nam Nguyen</h1>
+      <div class="role" data-en="Account Executive" data-vi="Chuyên viên Account (Account Executive)">Account Executive</div>
     </div>
     <div class="contact-block">
-      <div><span class="contact-icon">&#9742;</span> 0908 164 297</div>
-      <div><span class="contact-icon">&#9993;</span> namnguyenphuong0401@gmail.com</div>
-      <div><span class="contact-icon">&#9679;</span> <span data-en="HCM City, Vietnam" data-vi="TP. Hồ Chí Minh, Việt Nam">HCM City, Vietnam</span></div>
+      <div><span class="icon">&#9742;</span> 0908 164 297</div>
+      <div><span class="icon">&#9993;</span> namnguyenphuong0401@gmail.com</div>
+      <div><span class="icon">&#128205;</span> <span data-en="HCM City, Vietnam" data-vi="TP. Hồ Chí Minh, Việt Nam">HCM City, Vietnam</span></div>
     </div>
   </header>
 
   <section>
-    <h2 class="section-title" data-en="Professional Summary" data-vi="Tóm tắt năng lực">Professional Summary</h2>
-    <hr class="section-rule">
-    <p class="summary-text" data-en="Results-driven Junior Account Executive with a solid agency foundation in managing Influencer Marketing campaigns and execution timelines. Eager to leverage past operational experience, continuously learn, and quickly prove performance excellence to successfully transition into a full-time, official Account role."
-       data-vi="Chuyên viên Account Executive định hướng kết quả, có nền tảng vững chắc tại agency trong việc quản lý các chiến dịch Influencer Marketing và tiến độ triển khai. Sẵn sàng phát huy kinh nghiệm vận hành đã tích lũy, không ngừng học hỏi và nhanh chóng chứng minh năng lực để chuyển đổi thành công sang vị trí Account chính thức, toàn thời gian.">
+    <div class="sec-title" data-en="Professional Summary" data-vi="Tóm Tắt Năng Lực">Professional Summary</div>
+    <div class="sec-rule"></div>
+    <p class="summary-text"
+       data-en="Results-driven Junior Account Executive with a solid agency foundation in managing Influencer Marketing campaigns and execution timelines. Eager to leverage past operational experience, continuously learn, and quickly prove performance excellence to successfully transition into a full-time, official Account role."
+       data-vi="Là một Junior Account Executive định hướng kết quả, có nền tảng vững chắc tại agency trong việc quản lý các chiến dịch Influencer Marketing và tiến độ triển khai. Mong muốn phát huy kinh nghiệm vận hành đã tích lũy, không ngừng học hỏi và nhanh chóng chứng minh năng lực để chuyển đổi thành công sang vị trí Account chính thức, toàn thời gian.">
       Results-driven Junior Account Executive with a solid agency foundation in managing Influencer Marketing campaigns and execution timelines. Eager to leverage past operational experience, continuously learn, and quickly prove performance excellence to successfully transition into a full-time, official Account role.
     </p>
   </section>
 
   <section>
-    <h2 class="section-title" data-en="Educational" data-vi="Học vấn">Educational</h2>
-    <hr class="section-rule">
-    <p class="edu-title" data-en="Bachelor of Industrial University of Ho Chi Minh City | 2022 - 2026" data-vi="Cử nhân Trường Đại học Công nghiệp Thành phố Hồ Chí Minh | 2022 - 2026">Bachelor of Industrial University of Ho Chi Minh City | 2022 - 2026</p>
-    <ul class="bullets">
-      <li data-en='Achieved GPA 3.8 in Public Relation.' data-vi='Đạt GPA 3.8 môn Quan hệ Công chúng.'>Achieved GPA 3.8 in Public Relation.</li>
-      <li data-en='Earned GPA 3.8 in Consumer Behavior.' data-vi='Đạt GPA 3.8 môn Hành vi Người tiêu dùng.'>Earned GPA 3.8 in Consumer Behavior.</li>
-      <li data-en='Overall GPA: 3.44 / 4.0.' data-vi='GPA tích lũy: 3.44 / 4.0.'><strong>Overall GPA: 3.44 / 4.0.</strong></li>
+    <div class="sec-title" data-en="Educational" data-vi="Học Vấn">Educational</div>
+    <div class="sec-rule"></div>
+    <div class="edu-line">
+      <span class="org" data-en="Bachelor of Industrial University of Ho Chi Minh City" data-vi="Cử Nhân, Trường Đại Học Công Nghiệp TP. Hồ Chí Minh">Bachelor of Industrial University of Ho Chi Minh City</span>
+      <span class="dates">2022 - 2026</span>
+    </div>
+    <ul>
+      <li data-en='Achieved GPA 3.8 in <b>Public Relation</b>.' data-vi='Đạt GPA 3.8 môn <b>Quan hệ công chúng</b> (Public Relation).'>Achieved GPA 3.8 in <b>Public Relation</b>.</li>
+      <li data-en='Earned GPA 3.8 in <b>Consumer Behavior</b>.' data-vi='Đạt GPA 3.8 môn <b>Hành vi người tiêu dùng</b> (Consumer Behavior).'>Earned GPA 3.8 in <b>Consumer Behavior</b>.</li>
+      <li data-en='<b>Overall GPA: 3.44 / 4.0.</b>' data-vi='<b>GPA tích lũy: 3.44 / 4.0.</b>'><b>Overall GPA: 3.44 / 4.0.</b></li>
     </ul>
   </section>
 
   <section>
-    <h2 class="section-title" data-en="Professional Experience" data-vi="Kinh nghiệm làm việc">Professional Experience</h2>
-    <hr class="section-rule">
+    <div class="sec-title" data-en="Professional Experience" data-vi="Kinh Nghiệm Làm Việc">Professional Experience</div>
+    <div class="sec-rule"></div>
 
-    <div class="job">
-      <p class="job-header"><span class="company">ICON MEDIA</span> | <span class="dates">Apr 2026 - Sep 2026</span></p>
-      <p class="job-role" data-en="Junior Account Executive" data-vi="Chuyên viên Account (Junior Account Executive)">Junior Account Executive</p>
-      <ul class="bullets">
-        <li data-en='<strong>Influencer Marketing &amp; Execution Strategy:</strong> Spearheaded end-to-end booking strategies and media plans for Influencer/KOL/KOC networks across tier-1 FMCG, Personal Care, and Automotive brands (including Tiger, Bivina, Bioré, Eucerin, and Honda); successfully managed talent workflows to secure 100% on-time content rollout.'
-            data-vi='<strong>Chiến lược Influencer Marketing &amp; Triển khai:</strong> Chủ trì xây dựng chiến lược booking và media plan toàn diện cho mạng lưới Influencer/KOL/KOC thuộc các nhãn hàng FMCG, Personal Care và Ô tô hàng đầu (bao gồm Tiger, Bivina, Bioré, Eucerin và Honda); quản lý quy trình làm việc với talent, đảm bảo 100% nội dung được triển khai đúng tiến độ.'>
-            <strong>Influencer Marketing & Execution Strategy:</strong> Spearheaded end-to-end booking strategies and media plans for Influencer/KOL/KOC networks across tier-1 FMCG, Personal Care, and Automotive brands (including Tiger, Bivina, Bioré, Eucerin, and Honda); successfully managed talent workflows to secure 100% on-time content rollout.</li>
-        <li data-en='<strong>Project Scope &amp; Operations Management:</strong> Coordinated cross-functionally with internal creative, social media, and media procurement teams to maintain seamless execution; tracked project deliverables and timelines, consistently achieving &gt;90% overall campaign KPIs and delivering 100% committed content outcomes for client brand teams.'
-            data-vi='<strong>Quản lý Phạm vi Dự án &amp; Vận hành:</strong> Phối hợp liên phòng ban với đội ngũ sáng tạo, social media và media procurement nội bộ để đảm bảo triển khai liền mạch; theo dõi tiến độ và deliverables dự án, duy trì &gt;90% KPI chiến dịch tổng thể và hoàn thành 100% cam kết nội dung cho các đội ngũ thương hiệu khách hàng.'>
-            <strong>Project Scope & Operations Management:</strong> Coordinated cross-functionally with internal creative, social media, and media procurement teams to maintain seamless execution; tracked project deliverables and timelines, consistently achieving >90% overall campaign KPIs and delivering 100% committed content outcomes for client brand teams.</li>
-        <li data-en='<strong>Client &amp; External Partner Relations:</strong> Served as the primary point of contact for external clients and brand stakeholders; facilitated regular Work-In-Progress (WIP) status alignments, ensuring prompt, clear, and accurate communication across all campaign touchpoints.'
-            data-vi='<strong>Quan hệ Khách hàng &amp; Đối tác Bên ngoài:</strong> Là đầu mối liên hệ chính cho khách hàng và các bên liên quan của nhãn hàng; tổ chức các buổi cập nhật tiến độ (WIP) định kỳ, đảm bảo giao tiếp kịp thời, rõ ràng và chính xác xuyên suốt chiến dịch.'>
-            <strong>Client & External Partner Relations:</strong> Served as the primary point of contact for external clients and brand stakeholders; facilitated regular Work-In-Progress (WIP) status alignments, ensuring prompt, clear, and accurate communication across all campaign touchpoints.</li>
-        <li data-en='<strong>Documentation &amp; Commercial Management:</strong> Managed commercial and legal documentation, including cost quotations, contract negotiations, third-party vendor agreements, and post-meeting documentation (call notes/WIP reports), maintaining high standards of compliance and operational efficiency.'
-            data-vi='<strong>Quản lý Tài liệu &amp; Thương mại:</strong> Quản lý các tài liệu thương mại và pháp lý, bao gồm báo giá, đàm phán hợp đồng, thỏa thuận với nhà cung cấp bên thứ ba và tài liệu sau họp (call notes/báo cáo WIP), duy trì tiêu chuẩn cao về tuân thủ và hiệu quả vận hành.'>
-            <strong>Documentation & Commercial Management:</strong> Managed commercial and legal documentation, including cost quotations, contract negotiations, third-party vendor agreements, and post-meeting documentation (call notes/WIP reports), maintaining high standards of compliance and operational efficiency.</li>
+    <div class="exp-block">
+      <div class="exp-line">
+        <span class="org">ICON MEDIA</span>
+        <span class="dates" data-en="Apr 2026 - Sep 2026" data-vi="Tháng 4/2026 - Tháng 9/2026">Apr 2026 - Sep 2026</span>
+      </div>
+      <div class="role-title" data-en="Junior Account Executive" data-vi="Junior Account Executive">Junior Account Executive</div>
+      <ul>
+        <li data-en='<b>Influencer Marketing &amp; Strategy:</b> Spearheaded booking strategies and talent workflows for Influencer/KOL/KOC networks across FMCG, Personal Care, and Automotive brands, securing <b>100% on-time content rollout</b>.'
+            data-vi='<b>Chiến Lược &amp; Triển Khai Influencer Marketing:</b> Dẫn dắt chiến lược booking và quy trình làm việc với mạng lưới Influencer/KOL/KOC cho các nhãn hàng FMCG, Personal Care và Automotive, đảm bảo <b>100% nội dung được triển khai đúng tiến độ</b>.'>
+          <b>Influencer Marketing &amp; Strategy:</b> Spearheaded booking strategies and talent workflows for Influencer/KOL/KOC networks across FMCG, Personal Care, and Automotive brands, securing <b>100% on-time content rollout</b>.
+        </li>
+        <li data-en='<b>Project Operations &amp; Performance:</b> Coordinated with internal creative and media teams to track deliverables and timelines, achieving <b>100%+ of committed campaign KPIs</b> and content outcomes.'
+            data-vi='<b>Vận Hành Dự Án &amp; Hiệu Suất:</b> Phối hợp với đội ngũ Creative và Media nội bộ để theo dõi tiến độ và đầu việc, đạt <b>trên 100% chỉ tiêu KPI</b> và kết quả nội dung đã cam kết với chiến dịch.'>
+          <b>Project Operations &amp; Performance:</b> Coordinated with internal creative and media teams to track deliverables and timelines, achieving <b>100%+ of committed campaign KPIs</b> and content outcomes.
+        </li>
+        <li data-en='<b>Client &amp; Commercial Management:</b> Acted as <b>primary client contact</b> during WIP alignments and managed commercial documents (<b>quotations, contracts, vendor agreements</b>) to ensure smooth project execution.'
+            data-vi='<b>Quản Lý Khách Hàng &amp; Thương Mại:</b> Là <b>đầu mối chính làm việc với khách hàng</b> trong các buổi cập nhật WIP; quản lý hồ sơ thương mại (<b>báo giá, hợp đồng, thỏa thuận với đối tác</b>) nhằm đảm bảo dự án được triển khai suôn sẻ.'>
+          <b>Client &amp; Commercial Management:</b> Acted as <b>primary client contact</b> during WIP alignments and managed commercial documents (<b>quotations, contracts, vendor agreements</b>) to ensure smooth project execution.
+        </li>
       </ul>
     </div>
 
-    <div class="job">
-      <p class="job-header"><span class="company">LOTTE MART VIETNAM</span> | <span class="dates">Nov 2025 - Apr 2026</span></p>
-      <p class="job-role" data-en="Internship Program S8 - Content Creator &amp; Livestream Operation Support" data-vi="Chương trình Thực tập S8 - Content Creator &amp; Hỗ trợ Vận hành Livestream">Internship Program S8 - Content Creator & Livestream Operation Support</p>
-      <ul class="bullets">
-        <li data-en='Coordinated 20+ livestream and multi-stream campaigns across TikTok and Facebook, ensuring on-time campaign execution and alignment with operational requirements.'
-            data-vi='Điều phối hơn 20 chiến dịch livestream và multi-stream trên TikTok và Facebook, đảm bảo triển khai chiến dịch đúng tiến độ và phù hợp với yêu cầu vận hành.'>
-            Coordinated 20+ livestream and multi-stream campaigns across TikTok and Facebook, ensuring on-time campaign execution and alignment with operational requirements.</li>
-        <li data-en='Developed a standardized Store Streamer workflow, reducing setup time and improving campaign readiness for store teams.'
-            data-vi='Xây dựng quy trình Store Streamer chuẩn hóa, giúp giảm thời gian chuẩn bị và nâng cao mức độ sẵn sàng triển khai chiến dịch cho các đội ngũ tại cửa hàng.'>
-            Developed a standardized Store Streamer workflow, reducing setup time and improving campaign readiness for store teams.</li>
-        <li data-en='Leveraged AI-powered content production tools to accelerate livestream asset creation and support campaign scalability.'
-            data-vi='Ứng dụng công cụ sản xuất nội dung AI để đẩy nhanh tốc độ tạo tài nguyên livestream và hỗ trợ khả năng mở rộng chiến dịch.'>
-            Leveraged AI-powered content production tools to accelerate livestream asset creation and support campaign scalability.</li>
+    <div class="exp-block">
+      <div class="exp-line">
+        <span class="org">LOTTE MART VIETNAM</span>
+        <span class="dates" data-en="Nov 2025 - Apr 2026" data-vi="Tháng 11/2025 - Tháng 4/2026">Nov 2025 - Apr 2026</span>
+      </div>
+      <div class="role-title" data-en="Internship Program S8 - Content Creator &amp; Livestream Operation Support" data-vi="Chương Trình Thực Tập S8 - Content Creator &amp; Hỗ Trợ Vận Hành Livestream">Internship Program S8 - Content Creator &amp; Livestream Operation Support</div>
+      <ul>
+        <li data-en='Coordinated <b>20+ livestream</b> and multi-stream campaigns across TikTok and Facebook, <b>ensuring on-time campaign execution</b> and alignment with operational requirements.'
+            data-vi='Điều phối hơn <b>20 chiến dịch livestream</b> và multi-stream trên TikTok và Facebook, <b>đảm bảo triển khai đúng tiến độ</b> và phù hợp với yêu cầu vận hành.'>
+          Coordinated <b>20+ livestream</b> and multi-stream campaigns across TikTok and Facebook, <b>ensuring on-time campaign execution</b> and alignment with operational requirements.
+        </li>
+        <li data-en='Developed a standardized Store Streamer workflow, reducing setup time and improving campaign readiness for <b>store teams</b>.'
+            data-vi='Xây dựng quy trình chuẩn hóa cho Store Streamer, giúp rút ngắn thời gian chuẩn bị và nâng cao mức độ sẵn sàng triển khai chiến dịch cho <b>đội ngũ tại cửa hàng</b>.'>
+          Developed a standardized Store Streamer workflow, reducing setup time and improving campaign readiness for <b>store teams</b>.
+        </li>
+        <li data-en='Leveraged <b>AI-powered content production tools</b> to accelerate livestream asset creation and support campaign scalability.'
+            data-vi='Ứng dụng các <b>công cụ sản xuất nội dung tích hợp AI</b> để đẩy nhanh tốc độ tạo tài nguyên livestream và hỗ trợ mở rộng quy mô chiến dịch.'>
+          Leveraged <b>AI-powered content production tools</b> to accelerate livestream asset creation and support campaign scalability.
+        </li>
         <li data-en='Collected and analyzed livestream performance data, identifying audience behavior trends that improved scheduling decisions and content optimization.'
-            data-vi='Thu thập và phân tích dữ liệu hiệu quả livestream, xác định xu hướng hành vi khán giả để cải thiện quyết định lên lịch và tối ưu nội dung.'>
-            Collected and analyzed livestream performance data, identifying audience behavior trends that improved scheduling decisions and content optimization.</li>
-        <li data-en='Achieved a 40% increase in livestream productivity, generating 5.5M+ organic views while maintaining a 100% brand safety rate.'
-            data-vi='Đạt mức tăng 40% năng suất livestream, tạo ra hơn 5.5 triệu lượt xem tự nhiên trong khi vẫn duy trì tỷ lệ an toàn thương hiệu 100%.'>
-            Achieved a 40% increase in livestream productivity, generating 5.5M+ organic views while maintaining a 100% brand safety rate.</li>
+            data-vi='Thu thập và phân tích dữ liệu hiệu suất livestream, xác định xu hướng hành vi khán giả nhằm cải thiện quyết định lên lịch và tối ưu nội dung.'>
+          Collected and analyzed livestream performance data, identifying audience behavior trends that improved scheduling decisions and content optimization.
+        </li>
+        <li data-en='Achieved <b>a 40%</b> increase in livestream productivity, <b>generating 5.5M+ organic views</b> while maintaining <b>a 100% brand safety rate</b>.'
+            data-vi='Tăng <b>40%</b> năng suất livestream, <b>mang lại hơn 5,5 triệu lượt xem tự nhiên</b>, đồng thời duy trì <b>tỷ lệ an toàn thương hiệu 100%</b>.'>
+          Achieved <b>a 40%</b> increase in livestream productivity, <b>generating 5.5M+ organic views</b> while maintaining <b>a 100% brand safety rate</b>.
+        </li>
       </ul>
     </div>
 
-    <div class="job">
-      <p class="job-header"><span class="company">ADMIN FANPAGE</span> | <span class="dates">Jun 2025 - Apr 2026</span></p>
-      <p class="job-role" data-en="Freelance Content Social" data-vi="Content Social tự do (Freelance)">Freelance Content Social</p>
-      <ul class="bullets">
+    <div class="exp-block">
+      <div class="exp-line">
+        <span class="org">ADMIN FANPAGE</span>
+        <span class="dates" data-en="Jun 2025 - Apr 2026" data-vi="Tháng 6/2025 - Tháng 4/2026">Jun 2025 - Apr 2026</span>
+      </div>
+      <div class="role-title" data-en="Freelance Content Social" data-vi="Freelance Content Social">Freelance Content Social</div>
+      <ul>
         <li data-en='Managed content calendars and campaign execution across social media channels to support brand awareness and engagement objectives.'
             data-vi='Quản lý lịch nội dung và triển khai chiến dịch trên các kênh mạng xã hội nhằm hỗ trợ mục tiêu nhận diện thương hiệu và tương tác.'>
-            Managed content calendars and campaign execution across social media channels to support brand awareness and engagement objectives.</li>
+          Managed content calendars and campaign execution across social media channels to support brand awareness and engagement objectives.
+        </li>
         <li data-en='Conducted audience behavior analysis using Google Analytics and social listening tools to identify high-performing content opportunities.'
-            data-vi='Phân tích hành vi khán giả bằng Google Analytics và các công cụ social listening để xác định cơ hội nội dung hiệu quả cao.'>
-            Conducted audience behavior analysis using Google Analytics and social listening tools to identify high-performing content opportunities.</li>
-        <li data-en='Optimized content performance through continuous testing and reporting, resulting in 669K+ total views and 12K page visits during campaign periods.'
-            data-vi='Tối ưu hiệu suất nội dung thông qua thử nghiệm và báo cáo liên tục, đạt hơn 669K lượt xem và 12K lượt truy cập trang trong các giai đoạn chiến dịch.'>
-            Optimized content performance through continuous testing and reporting, resulting in 669K+ total views and 12K page visits during campaign periods.</li>
-        <li data-en='Collaborated with internal stakeholders to ensure timely content delivery and campaign alignment.'
-            data-vi='Phối hợp với các bên liên quan nội bộ để đảm bảo nội dung được giao đúng hạn và chiến dịch được nhất quán.'>
-            Collaborated with internal stakeholders to ensure timely content delivery and campaign alignment.</li>
+            data-vi='Phân tích hành vi khán giả bằng Google Analytics và các công cụ social listening để xác định cơ hội nội dung có hiệu suất cao.'>
+          Conducted audience behavior analysis using Google Analytics and social listening tools to identify high-performing content opportunities.
+        </li>
+        <li data-en='Optimized content performance through continuous testing and reporting, resulting in <b>669K+ total views</b> and <b>12K page visits</b> during campaign periods.'
+            data-vi='Tối ưu hiệu suất nội dung thông qua thử nghiệm và báo cáo liên tục, đạt <b>hơn 669K lượt xem</b> và <b>12K lượt truy cập trang</b> trong các giai đoạn chiến dịch.'>
+          Optimized content performance through continuous testing and reporting, resulting in <b>669K+ total views</b> and <b>12K page visits</b> during campaign periods.
+        </li>
+        <li data-en='Collaborated with internal stakeholders to ensure <b>timely content delivery</b> and campaign alignment.'
+            data-vi='Phối hợp với các bên liên quan nội bộ để đảm bảo <b>nội dung được bàn giao đúng hạn</b> và đồng bộ với chiến dịch.'>
+          Collaborated with internal stakeholders to ensure <b>timely content delivery</b> and campaign alignment.
+        </li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2 class="section-title" data-en="Core Competencies" data-vi="Năng lực cốt lõi">Core Competencies</h2>
-    <hr class="section-rule">
-    <div class="comp-line" data-en='<span class="comp-label">Marketing &amp; Commerce:</span> Social Commerce Strategy, SEO Standards, Creator &amp; Influencer Research, Google &amp; Facebook Ads, Campaign Calendar Management, Performance Reporting, AI Prompt Engineering.'
-         data-vi='<span class="comp-label">Marketing &amp; Thương mại:</span> Chiến lược Social Commerce, Tiêu chuẩn SEO, Nghiên cứu Creator &amp; Influencer, Google &amp; Facebook Ads, Quản lý Lịch Chiến dịch, Báo cáo Hiệu suất, AI Prompt Engineering.'>
-      <span class="comp-label">Marketing & Commerce:</span> Social Commerce Strategy, SEO Standards, Creator & Influencer Research, Google & Facebook Ads, Campaign Calendar Management, Performance Reporting, AI Prompt Engineering.</div>
-    <div class="comp-line" data-en='<span class="comp-label">Analytics Tools:</span> Google Analytics, Google Trends, Power BI, Meta Business Suite.'
-         data-vi='<span class="comp-label">Công cụ Phân tích:</span> Google Analytics, Google Trends, Power BI, Meta Business Suite.'>
-      <span class="comp-label">Analytics Tools:</span> Google Analytics, Google Trends, Power BI, Meta Business Suite.</div>
-    <div class="comp-line" data-en='<span class="comp-label">Creative Tools:</span> CapCut Pro, Canva Pro, Adobe Illustrator, Adobe Photoshop.'
-         data-vi='<span class="comp-label">Công cụ Sáng tạo:</span> CapCut Pro, Canva Pro, Adobe Illustrator, Adobe Photoshop.'>
-      <span class="comp-label">Creative Tools:</span> CapCut Pro, Canva Pro, Adobe Illustrator, Adobe Photoshop.</div>
-    <div class="comp-line" data-en='<span class="comp-label">Interpersonal Skills:</span> Analytical &amp; Growth Mindset, Professional Communication &amp; Stakeholder Coordination, Agile Task Prioritization, Collaborative Problem-Solving, Cross-functional Collaboration.'
-         data-vi='<span class="comp-label">Kỹ năng Giao tiếp:</span> Tư duy Phân tích &amp; Phát triển, Giao tiếp Chuyên nghiệp &amp; Điều phối các Bên liên quan, Sắp xếp Ưu tiên Công việc linh hoạt, Giải quyết Vấn đề, Hợp tác Liên phòng ban.'>
-      <span class="comp-label">Interpersonal Skills:</span> Analytical & Growth Mindset, Professional Communication & Stakeholder Coordination, Agile Task Prioritization, Collaborative Problem-Solving, Cross-functional Collaboration.</div>
+    <div class="sec-title" data-en="Core Competencies" data-vi="Năng Lực Cốt Lõi">Core Competencies</div>
+    <div class="sec-rule"></div>
+    <div class="comp-row" data-en='<b>Marketing &amp; Commerce:</b> Social Commerce Strategy, SEO Standards, Creator &amp; Influencer Research, Google &amp; Facebook Ads, Campaign Calendar Management, Performance Reporting, AI Prompt Engineering.'
+         data-vi='<b>Marketing &amp; Thương Mại:</b> Chiến lược Social Commerce, Tiêu chuẩn SEO, Nghiên cứu Creator &amp; Influencer, Google &amp; Facebook Ads, Quản lý lịch chiến dịch, Báo cáo hiệu suất, AI Prompt Engineering.'>
+      <b>Marketing &amp; Commerce:</b> Social Commerce Strategy, SEO Standards, Creator &amp; Influencer Research, Google &amp; Facebook Ads, Campaign Calendar Management, Performance Reporting, AI Prompt Engineering.
+    </div>
+    <div class="comp-row" data-en='<b>Analytics Tools:</b> Google Analytics, Google Trends, Power BI, Meta Business Suite.'
+         data-vi='<b>Công Cụ Phân Tích:</b> Google Analytics, Google Trends, Power BI, Meta Business Suite.'>
+      <b>Analytics Tools:</b> Google Analytics, Google Trends, Power BI, Meta Business Suite.
+    </div>
+    <div class="comp-row" data-en='<b>Creative Tools:</b> CapCut Pro, Canva Pro, Adobe Illustrator, Adobe Photoshop.'
+         data-vi='<b>Công Cụ Sáng Tạo:</b> CapCut Pro, Canva Pro, Adobe Illustrator, Adobe Photoshop.'>
+      <b>Creative Tools:</b> CapCut Pro, Canva Pro, Adobe Illustrator, Adobe Photoshop.
+    </div>
+    <div class="comp-row" data-en='<b>Interpersonal Skills:</b> Analytical &amp; Growth Mindset, Professional Communication &amp; Stakeholder Coordination, Agile Task Prioritization, Collaborative Problem-Solving, Cross-functional Collaboration.'
+         data-vi='<b>Kỹ Năng Cá Nhân:</b> Tư duy phân tích &amp; phát triển, Giao tiếp chuyên nghiệp &amp; phối hợp với các bên liên quan, Sắp xếp công việc linh hoạt (Agile), Giải quyết vấn đề hợp tác, Phối hợp liên phòng ban.'>
+      <b>Interpersonal Skills:</b> Analytical &amp; Growth Mindset, Professional Communication &amp; Stakeholder Coordination, Agile Task Prioritization, Collaborative Problem-Solving, Cross-functional Collaboration.
+    </div>
   </section>
 
   <section>
-    <h2 class="section-title" data-en="Certification" data-vi="Chứng chỉ">Certification</h2>
-    <hr class="section-rule">
-    <div class="comp-line" data-en='<span class="comp-label">Languages:</span> English B2 EF SET, TOEIC 700+.'
-         data-vi='<span class="comp-label">Ngoại ngữ:</span> Tiếng Anh B2 EF SET, TOEIC 700+.'>
-      <span class="comp-label">Languages:</span> English B2 EF SET, TOEIC 700+.</div>
-    <div class="comp-line" data-en='<span class="comp-label">Professional:</span> Microsoft Office Specialist (MOS), Persuading Others (LinkedIn Learning).'
-         data-vi='<span class="comp-label">Chuyên môn:</span> Microsoft Office Specialist (MOS), Persuading Others (LinkedIn Learning).'>
-      <span class="comp-label">Professional:</span> Microsoft Office Specialist (MOS), Persuading Others (LinkedIn Learning).</div>
-    <div class="comp-line" data-en='<span class="comp-label">Advanced Training:</span> Google Management (Coursera), Data Analytics for Excel (Coursera), Google Analytics, Digital Marketing (Coursera).'
-         data-vi='<span class="comp-label">Đào tạo Nâng cao:</span> Google Management (Coursera), Data Analytics for Excel (Coursera), Google Analytics, Digital Marketing (Coursera).'>
-      <span class="comp-label">Advanced Training:</span> Google Management (Coursera), Data Analytics for Excel (Coursera), Google Analytics, Digital Marketing (Coursera).</div>
+    <div class="sec-title" data-en="Certification" data-vi="Chứng Chỉ">Certification</div>
+    <div class="sec-rule"></div>
+    <div class="cert-row" data-en='<b>Languages:</b> English B2 EF SET, TOEIC 700+.'
+         data-vi='<b>Ngoại Ngữ:</b> Tiếng Anh B2 EF SET, TOEIC 700+.'>
+      <b>Languages:</b> English B2 EF SET, TOEIC 700+.
+    </div>
+    <div class="cert-row" data-en='<b>Professional:</b> Microsoft Office Specialist (MOS), Persuading Others (LinkedIn Learning).'
+         data-vi='<b>Chuyên Môn:</b> Microsoft Office Specialist (MOS), Persuading Others (LinkedIn Learning).'>
+      <b>Professional:</b> Microsoft Office Specialist (MOS), Persuading Others (LinkedIn Learning).
+    </div>
+    <div class="cert-row" data-en='<b>Advanced Training:</b> Google Management (Coursera), Data Analytics for Excel (Coursera), Google Analytics, Digital Marketing (Coursera).'
+         data-vi='<b>Đào Tạo Nâng Cao:</b> Google Management (Coursera), Data Analytics for Excel (Coursera), Google Analytics, Digital Marketing (Coursera).'>
+      <b>Advanced Training:</b> Google Management (Coursera), Data Analytics for Excel (Coursera), Google Analytics, Digital Marketing (Coursera).
+    </div>
   </section>
 
   <section>
-    <h2 class="section-title" data-en="Extra Activities" data-vi="Hoạt động khác">Extra Activities</h2>
-    <hr class="section-rule">
-    <p class="activity-title" data-en="Top 22 National Finalist | Z Marketer Season 6 (2026)" data-vi="Top 22 Toàn quốc | Z Marketer Mùa 6 (2026)">Top 22 National Finalist | Z Marketer Season 6 (2026)</p>
-    <p class="activity-team" data-en="Team: BA CHÚ ONG" data-vi="Đội: BA CHÚ ONG">Team: BA CHÚ ONG</p>
-    <ul class="bullets">
-      <li data-en='Executed an Integrated Marketing Communication (IMC) campaign proposal for brand case DermaAngel, outperforming nearly 200 competing teams nationwide to reach the Top 22 round.'
-          data-vi='Xây dựng và triển khai đề xuất chiến dịch Truyền thông Marketing Tích hợp (IMC) cho case thương hiệu DermaAngel, vượt qua gần 200 đội thi trên toàn quốc để lọt vào vòng Top 22.'>
-          Executed an Integrated Marketing Communication (IMC) campaign proposal for brand case DermaAngel, outperforming nearly 200 competing teams nationwide to reach the Top 22 round.</li>
+    <div class="sec-title" data-en="Extra Activities" data-vi="Hoạt Động Ngoại Khóa">Extra Activities</div>
+    <div class="sec-rule"></div>
+    <div class="activity-title" data-en="Top 22 National Finalist | Z Marketer Season 6 (2026)" data-vi="Top 22 Toàn Quốc | Z Marketer Mùa 6 (2026)">Top 22 National Finalist | Z Marketer Season 6 (2026)</div>
+    <div class="activity-team" data-en="Team: BA CHÚ ONG" data-vi="Đội: BA CHÚ ONG">Team: BA CHÚ ONG</div>
+    <ul>
+      <li data-en='Executed an <b>Integrated Marketing Communication (IMC)</b> campaign proposal for brand case DermaAngel, outperforming nearly 200 competing teams nationwide to reach the Top 22 round.'
+          data-vi='Xây dựng và triển khai đề xuất chiến dịch <b>Truyền Thông Marketing Tích Hợp (IMC)</b> cho case study thương hiệu DermaAngel, vượt qua gần 200 đội thi trên toàn quốc để lọt vào Top 22.'>
+        Executed an <b>Integrated Marketing Communication (IMC)</b> campaign proposal for brand case DermaAngel, outperforming nearly 200 competing teams nationwide to reach the Top 22 round.
+      </li>
     </ul>
   </section>
 
 </div>
 
 <script>
-  const state = { lang: 'en' };
-  const enLabel = document.getElementById('enLabel');
-  const viLabel = document.getElementById('viLabel');
-  const toggle = document.getElementById('langToggle');
-
-  function applyLanguage(lang){
-    document.querySelectorAll('[data-en]').forEach(el => {
-      const content = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-vi');
-      if (content !== null) {
-        el.innerHTML = content;
-      }
-    });
-    enLabel.classList.toggle('active', lang === 'en');
-    viLabel.classList.toggle('active', lang === 'vi');
-    document.documentElement.lang = lang;
-  }
-
-  toggle.addEventListener('click', () => {
-    state.lang = state.lang === 'en' ? 'vi' : 'en';
-    applyLanguage(state.lang);
+function setLang(lang){
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    el.innerHTML = el.getAttribute('data-' + lang);
   });
-
-  applyLanguage(state.lang);
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+  document.documentElement.lang = lang;
+}
 </script>
 
 </body>
